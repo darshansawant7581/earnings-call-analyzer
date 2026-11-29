@@ -1,2 +1,22 @@
-# earnings-call-analyzer
-Earnings Call Analyzer uses Mistral via Ollama to turn earnings call transcripts into concise, useful insights. It generates a three-sentence summary, classifies sentiment, and highlights financial themes such as growth, risks, and guidance. The app uses a FastAPI backend and Streamlit frontend.
+# Earnings Call Analyzer (Mistral + Ollama)
+
+AI-powered tool for summarizing earnings call transcripts, classifying sentiment,
+and extracting key financial insights.
+
+## Features
+- 3-sentence earnings call summary
+- Sentiment classification
+- Key financial insights (growth, risks, guidance)
+- FastAPI backend + Streamlit frontend
+
+## How to Run
+1. Pull model:
+   ollama pull mistral
+2. Start backend:
+   uvicorn backend.main:app --reload
+3. Start frontend:
+   streamlit run frontend/app.py
+
+
+
+
